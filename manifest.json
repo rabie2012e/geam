@@ -1,0 +1,87 @@
+{
+  "name": "صلواتي — أوقات الصلاة والمصحف",
+  "short_name": "صلواتي",
+  "description": "أوقات الصلاة حسب مدينتك، المصحف، وستريك يعدّ أيامك بدون صلاة فايتة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0C1626",
+  "theme_color": "#0C1626",
+  "icons": [
+    {
+      "src": "salawati-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "salawati-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "salawati-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "الستريك",
+      "short_name": "ستريك",
+      "url": "app.html#streak",
+      "icons": [
+        {
+          "src": "salawati-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "القبلة",
+      "short_name": "قبلة",
+      "url": "app.html#qibla",
+      "icons": [
+        {
+          "src": "salawati-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "id": "/geam/app.html",
+  "categories": [
+    "lifestyle",
+    "utilities",
+    "education"
+  ],
+  "prefer_related_applications": false,
+  "screenshots": [
+    {
+      "src": "shot-times.png",
+      "sizes": "540x1170",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "أوقات اليوم"
+    },
+    {
+      "src": "shot-streak.png",
+      "sizes": "540x1170",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "ستريك صلواتي"
+    },
+    {
+      "src": "shot-qibla.png",
+      "sizes": "540x1170",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "اتجاه القبلة"
+    }
+  ]
+}
